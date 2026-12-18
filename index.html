@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Crowned by Wura | Unisex Beauty Salon, Bodija, Ibadan</title>
+<meta name="claude:search" content="Demo website for Crowned by Wura, a women-owned unisex beauty salon in Bodija, Ibadan. Visitors browse hair styling, barbing and manicure services, read reviews and book through WhatsApp. Dark plum and gold luxury look, similar to a premium salon landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;0,700;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div class="wrap">
+<a class="logo" href="#top"><svg viewBox="0 0 64 48" fill="none" stroke="#C9A24B" stroke-width="3" stroke-linejoin="round"><path d="M6 40 L10 12 L22 26 L32 6 L42 26 L54 12 L58 40 Z"/><path d="M6 44 H58"/></svg>Crowned by Wura</a>
+<ul><li><a href="#services">Services</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#visit">Visit</a></li></ul>
+<a class="btn" href="#book" style="padding:9px 20px;font-size:15px">Book</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+<div>
+<h1>Wear your <em>crown</em> well.</h1>
+<p>A women-owned unisex salon in Bodija, Ibadan. Neat hair, sharp cuts, polished nails, and a calm space to enjoy them in.</p>
+<div class="cta"><a class="btn" href="#book">Book an appointment</a><a class="btn ghost" href="tel:+2349139172329">Call 0913 917 2329</a></div>
+<div class="rating"><div><b>4.9</b>Google rating</div><div><b>13</b>Customer reviews</div><div><b>Bodija</b>Oshin Street</div></div>
+</div>
+<div class="crest" aria-hidden="true">
+<svg viewBox="0 0 64 48" fill="none" stroke="#C9A24B" stroke-width="1.6" stroke-linejoin="round"><path d="M6 40 L10 12 L22 26 L32 6 L42 26 L54 12 L58 40 Z"/><path d="M6 44 H58"/><circle cx="10" cy="10" r="2"/><circle cx="32" cy="4" r="2"/><circle cx="54" cy="10" r="2"/></svg>
+<span>Hair · Barbing · Nails</span>
+</div>
+</div></header>
+
+<section id="services"><div class="wrap">
+<h2>What we do</h2>
+<p class="lead">From a clean haircut to a full style, every client leaves feeling put together.</p>
+<div class="services">
+<div class="svc"><h3>Hair styling</h3><p>Neat, long-lasting styles made by a professional team. Many clients come back again and again.</p></div>
+<div class="svc"><h3>Barbing</h3><p>Fresh cuts and clean lines for men, in a relaxed and welcoming setting.</p></div>
+<div class="svc"><h3>Manicure</h3><p>Careful nail care with a finish that lasts. Ask for the latest looks.</p></div>
+</div>
+</div></section>
+
+<section class="light" id="reviews"><div class="wrap">
+<h2>Loved in Bodija</h2>
+<p class="lead">Rated 4.9 out of 5 by our clients on Google.</p>
+<div class="quotes">
+<blockquote>I’ve made my hair 3 times here now, and it’s absolutely worth it.<small>Adejoke A.</small></blockquote>
+<blockquote>Services are top notch, I love my hair always.<small>Blessing H.</small></blockquote>
+<blockquote>I had a great time barbing my hair there.<small>Olagunju E.</small></blockquote>
+</div>
+</div></section>
+
+<section id="visit"><div class="wrap visit">
+<div>
+<h2>Find us</h2>
+<dl>
+<dt>Address</dt><dd>Lifeforte Junction, 2 Oshin St, Bodija, Ibadan 200005, Oyo</dd>
+<dt>Phone</dt><dd><a href="tel:+2349139172329">0913 917 2329</a></dd>
+<dt>Plus code</dt><dd>CWH6+39 Ibadan</dd>
+</dl>
+<p style="margin-top:28px"><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Crownedbywura+Unisex+beauty+Salon+Bodija+Ibadan" target="_blank" rel="noopener">Open in Google Maps</a></p>
+</div>
+<form id="book" onsubmit="return false">
+<h3 style="font-size:28px;margin-bottom:20px">Book on WhatsApp</h3>
+<label for="n">Your name</label><input id="n" autocomplete="name">
+<label for="s">Service</label>
+<select id="s"><option>Hair styling</option><option>Barbing</option><option>Manicure</option></select>
+<label for="d">Preferred day</label><input id="d" placeholder="e.g. Saturday morning">
+<button class="btn" id="go" type="button" style="width:100%">Send request</button>
+</form>
+</div></section>
+
+<footer><div class="wrap">© Crowned by Wura Unisex Beauty Salon, Bodija, Ibadan. Demo website concept.</div></footer>
+<script>
+document.getElementById('go').addEventListener('click',function(){
+var n=document.getElementById('n').value.trim()||'a client',s=document.getElementById('s').value,d=document.getElementById('d').value.trim();
+var t='Hello Crowned by Wura, I’m '+n+'. I’d like to book '+s+(d?' on '+d:'')+'.';
+window.open('https://wa.me/2349139172329?text='+encodeURIComponent(t),'_blank','noopener');
+});
+</script>
+</body>
+</html>
